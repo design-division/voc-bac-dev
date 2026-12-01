@@ -288,8 +288,8 @@ fieldset#checkbox-598945f0-8359-4f49-8d4d-12be1666f69c {
 
     /*Styles*/
     border-radius: 50px;
-    padding: var(--primary-button-padding-y) var(--primary-button-padding-x) !important;
-    padding-top: calc(var(--tertiary-button-padding-y) + 2px) !important;
+    padding: var(--primary-button-padding-top) var(--primary-button-padding-left) !important;
+    padding-top: calc(var(--tertiary-button-padding-top) + 2px) !important;
     text-align: right;
     text-transform: uppercase;
     font-family: var(--primary-button-font-font-family);
